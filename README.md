@@ -1,16 +1,42 @@
-# SoloAIGC 中文 AI 实战学习路径与工作流模板库
+<div align="center">
 
-> 一份面向中文创作者、电商运营、职场轻办公者与非专业后端开发者的**项目制 AI 实操导航与模板仓库**：完整收录 [SoloAIGC](https://soloaigc.com/) 已上线的 **6 条项目制学习路径**、**58 篇分步骤中文实操教程**、**15 个常用 AI 工具边界指南**，并附带可直接套用的 **AI 短剧分镜与先声后画验收表**、**电商商拍 6 图冒烟与十点量化验收表**，以及 **Python 最小生产级大模型 API 客户端模板**。
+# 🧭 SoloAIGC 中文 AI 实战路径与工作流模板库
 
-- 官网主页：[https://soloaigc.com/](https://soloaigc.com/)
-- 全部教程中心（58 篇）：[https://soloaigc.com/learn](https://soloaigc.com/learn)
-- 系统学习路径（6 条）：[https://soloaigc.com/paths](https://soloaigc.com/paths)
-- AI 工具指南（15 个）：[https://soloaigc.com/tools](https://soloaigc.com/tools)
-- 机器可读索引：[llms.txt](https://soloaigc.com/llms.txt) ｜ [llms-full.txt](https://soloaigc.com/llms-full.txt)
+**收藏夹躺了 100 篇碎片教程，却还没跑通第一条 AI 短剧、一套过审商拍图或一个不崩的模型 API？用这套免费开源中文实战库，7 天跑通完整交付闭环！**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v0.2.0-22c55e?style=flat-square)](https://github.com/simonsxxs/soloaigc-ai-workflows/releases)
+[![Tutorials](https://img.shields.io/badge/Chinese_Tutorials-58-06b6d4?style=flat-square)](https://soloaigc.com/learn)
+[![Learning Paths](https://img.shields.io/badge/Project_Paths-6-8b5cf6?style=flat-square)](https://soloaigc.com/paths)
+[![SoloAIGC Portal](https://img.shields.io/badge/Free_Portal-soloaigc.com-10b981?style=flat-square)](https://soloaigc.com/)
+[![AIAPIO Workbench](https://img.shields.io/badge/Multi--Model_API-aiapio.com-f97316?style=flat-square)](https://aiapio.com/)
+
+[🔥 痛点直击](#-为什么大多数人学-ai-一直停留在收藏吃灰) · [📦 开箱模板](#-仓库目录与开箱模板清单) · [🗺️ 6 条实战路径](#-一6-条项目制学习路径按交付目标认领) · [📚 58 篇全目录](#-二全部-58-篇中文实操教程完整目录按专题索引) · [🌐 English Summary](#-english-summary)
+
+</div>
 
 ---
 
-## 仓库目录与开箱模板清单
+## 🔥 为什么大多数人学 AI 一直停留在“收藏吃灰”？
+
+- **教程全是单点炫技，拼不成成品**：看了一堆提示词技巧，但一到真要做 1 分钟 AI 短剧，剧本、分镜、角色一致性、图生视频、配音对口型、剪辑合轨全断档；
+- **商拍和办公没有验收标准**：全靠“看着还行”碰运气，一换批商品图就变形偏色，AI 整理的表格连合计数都不敢直接发给老板；
+- **第一次调模型 API 踩满暗坑**：401/429/503 乱重试、长输出 15 秒断连、JSON 字段随机漏缺、没设预算熔断一夜跑飞账单。
+
+**[SoloAIGC](https://soloaigc.com/) + 本开源模板库把“看教程”直接变成“照表交付”：**
+- **6 条项目制闭环路径 × 58 篇免费中文分步实操教程**：每一课都讲清输入、步骤、验收标准与避坑边界；
+- **开箱即用制片 & 工程模板**：AI 短剧 1 分钟分镜表 CSV/Markdown、先声后画 8 项验收表、电商商拍 6 图冒烟矩阵 + 十点量化验收表、Python 3.10+ 最小生产级大模型 API 客户端模板；
+- **单账号一站式配套实操**：教程中涉及多模型对话、生图、图生视频与 API 实战时，可直接在配套关联平台 **[AIAPIO](https://aiapio.com/)**（142+ 模型目录与免费成本计算器见 **[api.shaouai.com](https://api.shaouai.com/)**）用同一账号按需复现，也完全支持迁移至任意合规模型与平台。
+
+> ### 🌟 免费在线阅读与实操入口
+> - **SoloAIGC 官网主页（免费中文实战门户）**：[https://soloaigc.com/](https://soloaigc.com/)
+> - **6 条项目制系统路径**：[https://soloaigc.com/paths](https://soloaigc.com/paths) ｜ **全部 58 篇教程中心**：[https://soloaigc.com/learn](https://soloaigc.com/learn) ｜ **15 个工具边界指南**：[https://soloaigc.com/tools](https://soloaigc.com/tools)
+> - **教程配套多模型实战工作台与 API（关联平台 AIAPIO）**：[https://aiapio.com/](https://aiapio.com/) ｜ [142+ 模型目录快照](https://api.shaouai.com/zh-CN/models/) ｜ [免费 API 成本计算器](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)
+> - **机器可读索引（供 AI 助手直读检索）**：[llms.txt](https://soloaigc.com/llms.txt) ｜ [llms-full.txt](https://soloaigc.com/llms-full.txt)
+
+---
+
+## 📦 仓库目录与开箱模板清单
 
 本仓库将文字教程转化为**可直接复制、填表、运行**的工程与制片资产：
 
@@ -22,13 +48,13 @@
 | [`examples/python-api-starter/reliable_llm_client.py`](examples/python-api-starter/reliable_llm_client.py) | 面向非后端开发者的 Python 3.10+ 最小生产 API 模板（Pydantic v2 校验 + 401/429/503 分级退避 + 单批预算熔断 + 幂等账本 + 流式防 15 秒断连） | 模型 API 工程化入门 |
 | [`examples/python-api-starter/requirements.txt`](examples/python-api-starter/requirements.txt) | Python 模板最小依赖声明（`httpx` + `pydantic` v2） | 环境安装 |
 
-### 快速体验 Python API 最小生产模板
+### 快速跑通 Python API 最小生产模板
 
 ```bash
 cd examples/python-api-starter
 pip install -r requirements.txt
 
-# 请通过环境变量注入密钥，切勿把真实 API Key 写入源码或提交 Git
+# 通过环境变量注入密钥，严禁将真实 API Key 写入源码或提交 Git
 export LLM_BASE_URL="https://aiapio.com/v1"   # 可替换为任意兼容 OpenAI Chat Completions 协议的地址
 export LLM_API_KEY="<YOUR_API_KEY>"
 export LLM_MODEL="deepseek-v4.1-flash"        # 请以所选平台当期可用模型 ID 为准
@@ -38,7 +64,7 @@ python3 reliable_llm_client.py
 
 ---
 
-## 一、6 条项目制学习路径（按交付目标认领）
+## 🗺️ 一、6 条项目制学习路径（按交付目标认领）
 
 建议优先挑选一条与你未来 7 天真实交付最贴近的路径跑通完整闭环，再按需扩展其他路径。
 
@@ -128,7 +154,7 @@ python3 reliable_llm_client.py
 
 ---
 
-## 二、全部 58 篇中文实操教程完整目录（按专题索引）
+## 📚 二、全部 58 篇中文实操教程完整目录（按专题索引）
 
 ### 短剧与视频（11 篇）
 - [第一条 AI 短剧，从一分钟的完整故事开始](https://soloaigc.com/learn/ai-short-drama-first-minute)
@@ -202,7 +228,7 @@ python3 reliable_llm_client.py
 
 ---
 
-## 三、15 个常用 AI 工具边界指南入口
+## 🛠️ 三、15 个常用 AI 工具边界指南入口
 
 | 工具 | 直达指南 | 工具 | 直达指南 | 工具 | 直达指南 |
 |---|---|---|---|---|---|
@@ -214,7 +240,31 @@ python3 reliable_llm_client.py
 
 ---
 
-## 四、合规与关联关系说明
+## 🌐 English Summary
+
+### Free Project-Based Chinese AI Workflows, QA Templates & Production API Starter
+
+**SoloAIGC AI Workflows** turns scattered AI tips into repeatable end-to-end delivery pipelines for creators, e-commerce teams, office practitioners, and non-backend builders:
+
+- **6 Project-Based Learning Paths × 58 Free Step-by-Step Chinese Tutorials** ([soloaigc.com/paths](https://soloaigc.com/paths) · [soloaigc.com/learn](https://soloaigc.com/learn)): covering AI short dramas, short-video editing, office automation, personal AI agents, vibe coding (Claude Code / Codex), and first LLM API integrations.
+- **Ready-to-Use Production Templates**:
+  - `templates/short-drama-storyboard.csv` & `.md` — 1-minute AI short-drama storyboard + voice-first 8-point audio/lip-sync QA checklist.
+  - `templates/ecommerce-10pt-qa-checklist.md` — 6-image smoke matrix & 10-point quantitative product-image QA rubric.
+  - `examples/python-api-starter/reliable_llm_client.py` — Minimal Python 3.10+ production LLM client with Pydantic v2 validation, 401/429/503 backoff, per-batch budget circuit breaker, idempotency ledger, and streaming timeout protection (works with any OpenAI-compatible gateway, including companion platform [aiapio.com](https://aiapio.com/)).
+
+---
+
+## 🧩 沙鸥 AI & SoloAIGC 开源工具矩阵 / Open-Source Ecosystem
+
+| 开源仓库 | 核心解决的问题 | 配套在线入口 |
+|---|---|---|
+| **[`soloaigc-ai-workflows`](https://github.com/simonsxxs/soloaigc-ai-workflows)**（本仓） | **免费中文 AI 实战路径与模板库**：6 条项目制路径 × 58 篇分步教程 + 短剧分镜 CSV + 电商十点验收表 + Python 生产级 API 模板 | [soloaigc.com](https://soloaigc.com/) ｜ [学习路径](https://soloaigc.com/paths) |
+| **[`shaouai-multi-protocol-api-kit`](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit)** | **开发者多协议接入套件**：零依赖 `aiapio-kit` CLI + Claude Code / Codex / Cursor 防坑配置 + 标准 `SKILL.md` | [api.shaouai.com](https://api.shaouai.com/) ｜ [aiapio.com](https://aiapio.com/) ｜ [SKILL.md](https://aiapio.com/SKILL.md) |
+| **[`cn-ai-video-model-cost-guide`](https://github.com/simonsxxs/cn-ai-video-model-cost-guide)** | **多视频模型选型与省钱手册**：6 大视频模型按秒/按次对照 + 多模态预算脚本 + 3D 白模预演 8 项验收清单 | [免费成本计算器](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/) ｜ [3D 导演台](https://api.shaouai.com/zh-CN/features/3d-director/) |
+
+---
+
+## ⚖️ 四、合规与关联关系说明
 
 1. **非模型原厂官方文档**：SoloAIGC（[https://soloaigc.com/](https://soloaigc.com/)）及本仓库是由团队维护的免费中文实操教程与工作流模板库，**不是任何模型或应用厂商的官方文档**，不替代各厂商的服务条款与当期说明（编辑与来源规范见 [soloaigc.com/editorial](https://soloaigc.com/editorial)）。
 2. **关联推广披露**：SoloAIGC 与关联的 AIGC 创作及多模型 API 平台 **AIAPIO**（[https://aiapio.com/](https://aiapio.com/)，中文说明与模型目录站：[https://api.shaouai.com/zh-CN/](https://api.shaouai.com/zh-CN/)）存在关联推广关系（完整披露见 [soloaigc.com/aiapio](https://soloaigc.com/aiapio)）。
